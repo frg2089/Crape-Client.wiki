@@ -9,15 +9,15 @@
 >
 > Side=1
 >
-> Name=军事行动: XXXX
+> Name=`Key`
 >
-> Summary=XXXXXXXXXXXX`\[n]\[t]`任务目标一: XXXX
+> Summary=`Key`
 
 `Side`决定这个任务的派系(如萌军) 为uint 在官方原版下 0指萌军 1指酥联
 
-`Name`决定显示在任务列表中的任务名称
+`Name`决定显示在任务列表中的任务名称,读取(未定名)的ini文件中名为MISSION的section中的键的值
 
-`Summary`的内容将会显示在简报框中.
+`Summary`的内容将会显示在简报框中,读取(未定名)的ini文件中名为MISSION的section中的键的值
 
 以下文本将会在`Summary`中替换
 * `\[n]`将会被替换成换行符
