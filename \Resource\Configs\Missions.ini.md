@@ -7,17 +7,17 @@
 每个`[Section]`必须包含一个`Side`一个`Name`和一个`Summary`,即
 > [SOV01NMD.MAP]
 >
-> Side=1
+> Side=`Value`
 >
-> Name=`Key`
+> Name=`Value`
 >
-> Summary=`Key`
+> Summary=`Value`
 
 `Side`决定这个任务的派系(如萌军) 为uint 在官方原版下 0指萌军 1指酥联
 
-`Name`决定显示在任务列表中的任务名称,读取(未定名)的ini文件中名为MISSION的section中的键的值
+`Name`决定显示在任务列表中的任务名称
 
-`Summary`的内容将会显示在简报框中,读取(未定名)的ini文件中名为MISSION的section中的键的值
+`Summary`的内容将会显示在简报框中
 
 以下文本将会在`Summary`中替换
 * `\[n]`将会被替换成换行符
